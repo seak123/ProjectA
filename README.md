@@ -3,6 +3,7 @@
 > A **turn-based card tactics** game in Lua: play cards each round to command units on a grid, driven by an explicit round state machine and a replayable battle performer.
 
 <p align="left">
+  <img alt="Created" src="https://img.shields.io/badge/created-Apr_2021-6f42c1">
   <img alt="Lua" src="https://img.shields.io/badge/Language-Lua-2C2D72?logo=lua">
   <img alt="Engine" src="https://img.shields.io/badge/Engine-Unity%20%2B%20xLua-000000?logo=unity">
   <img alt="Status" src="https://img.shields.io/badge/status-prototype-orange">
